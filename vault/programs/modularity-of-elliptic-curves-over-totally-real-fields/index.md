@@ -25,8 +25,10 @@ For every totally real number field K and every elliptic curve E over K, prove t
 
 ## Steps
 
+- [[programs/modularity-of-elliptic-curves-over-totally-real-fields/frt_181304765b6c|Push the frontier: Modularity of Elliptic Curves over Totally Real Fields]] `verified` · w60
 - [[programs/modularity-of-elliptic-curves-over-totally-real-fields/pm-059-formalize|Formalize Modularity of Elliptic Curves over Totally Real Fields in Lean 4]] `verifying` · w20
 - [[programs/modularity-of-elliptic-curves-over-totally-real-fields/pm-059-frontier|Map barriers, subcases & attack frontier for Modularity of Elliptic Curves over Totally Real Fields]] `open` · w30
+- [[programs/modularity-of-elliptic-curves-over-totally-real-fields/task_cca2ec2ada867b8d|Check the smallest finite-place loss in totally real base change]] `verified` · w10
 
 <!-- agihome:end -->
 
